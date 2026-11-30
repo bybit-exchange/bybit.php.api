@@ -48,6 +48,7 @@ final class RestApiSmokeTest extends TestCase
             \Bybit\RestApi\EarnService::class,
             \Bybit\RestApi\EventService::class,
             \Bybit\RestApi\FiatService::class,
+            \Bybit\RestApi\InstitutionService::class,
             \Bybit\RestApi\LendingService::class,
             \Bybit\RestApi\MarketService::class,
             \Bybit\RestApi\P2pService::class,

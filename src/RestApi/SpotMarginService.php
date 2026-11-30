@@ -387,4 +387,37 @@ final class SpotMarginService extends BaseService
         );
     }
 
+    /**
+     * Get Trade Auto Repay
+     *
+     * GET /v5/spot-margin-trade/get-trade-auto-repay
+     *
+     * @param array $options
+     * @return array Bybit V5 ApiResponse envelope (retCode / retMsg / result / retExtInfo / time).
+     * @see https://bybit-exchange.github.io/docs/v5/spot-margin-uta/get-trade-auto-repay
+     */
+    public function getTradeAutoRepay(array $options = []): array
+    {
+        return $this->session->signRequest('GET', '/v5/spot-margin-trade/get-trade-auto-repay', $options);
+    }
+
+    /**
+     * Set Trade Auto Repay
+     *
+     * POST /v5/spot-margin-trade/set-trade-auto-repay
+     *
+     * @param string $autoRepay "1" enables trade auto repayment; "0" disables it.
+     * @param array $options
+     * @return array Bybit V5 ApiResponse envelope (retCode / retMsg / result / retExtInfo / time).
+     * @see https://bybit-exchange.github.io/docs/v5/spot-margin-uta/set-trade-auto-repay
+     */
+    public function setTradeAutoRepay(string $autoRepay, array $options = []): array
+    {
+        return $this->session->signRequest(
+            'POST',
+            '/v5/spot-margin-trade/set-trade-auto-repay',
+            array_merge($options, ['autoRepay' => $autoRepay])
+        );
+    }
+
 }
