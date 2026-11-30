@@ -1,0 +1,36 @@
+tests/RestApiSmokeTest.php
+  s_a46d17cc8c0175::t_147d2f10ff8a57 51
+src/RestApi/SpotMarginService.php
+  s_a46d17cc8c0175::t_d48c66e3347b63 397-412
+  s_a46d17cc8c0175::t_4c3c6974524da0 394-396
+  s_a46d17cc8c0175::t_0c3ae88a206bb1 413-415
+  s_a46d17cc8c0175::t_1b6b2ff399a7b9 390-393,416-422
+src/RestApi/InstitutionService.php
+  s_e381ab1ff83298::t_2c8e1b430f96d7 1-23
+src/Client.php
+  s_a46d17cc8c0175::t_c94a810c714bea 18,52,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "26d8a2311187018a672304ac43c6f9f3471a6710",
+  "prompts": {},
+  "sessions": {
+    "s_a46d17cc8c0175": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b58-0591-7061-bfe4-89fe2710d6e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    },
+    "s_e381ab1ff83298": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22af2-4402-72e1-bdf3-689c8a1d9431",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    }
+  }
+}
