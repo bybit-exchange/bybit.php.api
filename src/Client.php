@@ -15,6 +15,7 @@ use Bybit\RestApi\CryptoLoanService;
 use Bybit\RestApi\EarnService;
 use Bybit\RestApi\EventService;
 use Bybit\RestApi\FiatService;
+use Bybit\RestApi\InstitutionService;
 use Bybit\RestApi\LendingService;
 use Bybit\RestApi\MarketService;
 use Bybit\RestApi\P2pService;
@@ -48,6 +49,7 @@ final class Client
     public readonly EarnService $earn;
     public readonly EventService $event;
     public readonly FiatService $fiat;
+    public readonly InstitutionService $institution;
     public readonly LendingService $lending;
     public readonly MarketService $market;
     public readonly P2pService $p2p;
@@ -80,6 +82,7 @@ final class Client
         $this->earn = new EarnService($this->session);
         $this->event = new EventService($this->session);
         $this->fiat = new FiatService($this->session);
+        $this->institution = new InstitutionService($this->session);
         $this->lending = new LendingService($this->session);
         $this->market = new MarketService($this->session);
         $this->p2p = new P2pService($this->session);
