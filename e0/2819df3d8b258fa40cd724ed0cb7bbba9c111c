@@ -1,0 +1,21 @@
+src/Bybit.php
+  s_68e41568d6e4e9::t_7bcaeea306dcae 12
+CHANGELOG.md
+  s_68e41568d6e4e9::t_7bcaeea306dcae 3-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "e02819df3d8b258fa40cd724ed0cb7bbba9c111c",
+  "prompts": {},
+  "sessions": {
+    "s_68e41568d6e4e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a9b-4d34-7b51-b894-2ba1fb16c35e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    }
+  }
+}
