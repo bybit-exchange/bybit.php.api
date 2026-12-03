@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3 — 2026-12-03
+
+### Added
+- `InstitutionService::queryConnectionLimit(...)` to query institutional connection limits.
+- `SpotMarginService::getTradeAutoRepay(...)` and `SpotMarginService::setTradeAutoRepay(...)` to read and update spot margin auto-repayment settings.
+
 ## 0.1.2 — 2026-10-28
 
 ### Fixed
