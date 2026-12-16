@@ -30,6 +30,23 @@ final class RestApiContractTest extends TestCase
         }
     }
 
+    public function testCardLimitUsesExplicitCardIdWhenOptionsContainAliases(): void
+    {
+        $history = [];
+        $client = $this->makeClient($history);
+
+        $client->fiat->getCardLimit('explicit', [
+            'cardId' => 'camel',
+            'card_id' => 'snake',
+        ]);
+
+        $this->assertCount(1, $history);
+        $request = $history[0]['request'];
+        $this->assertSame('POST', $request->getMethod());
+        $this->assertSame('/v5/card/limit/get', $request->getUri()->getPath());
+        $this->assertSame('{"cardId":"explicit"}', (string) $request->getBody());
+    }
+
     public function testTradeInfoForAnalysisRequiresAndSendsSymbol(): void
     {
         $history = [];

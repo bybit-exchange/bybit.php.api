@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4 — 2026-12-16
+
+### Added
+- `FiatService::getCardLimit(...)`
+- `FiatService::listCard(...)`
+
 ## 0.1.3 — 2026-12-03
 
 ### Added
