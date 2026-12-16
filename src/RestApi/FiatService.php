@@ -124,4 +124,41 @@ final class FiatService extends BaseService
         return $this->session->signRequest('GET', '/v5/fiat/trade-query', $options);
     }
 
+    /**
+     * Query card limits
+     *
+     * POST /v5/card/limit/get
+     *
+     * @param string $cardId Card ID owned by the authenticated user. Empty or whitespace-only values are invalid.
+     * @param array $options
+     * @return array Bybit V5 ApiResponse envelope (retCode / retMsg / result / retExtInfo / time).
+     * @throws \InvalidArgumentException If the card ID is empty or whitespace-only.
+     * @see https://bybit-exchange.github.io/docs/v5/bybit-card/card-limit
+     */
+    public function getCardLimit(string $cardId, array $options = []): array
+    {
+        if (preg_match('/^\s*$/uD', $cardId) === 1) {
+            throw new \InvalidArgumentException('cardId must not be empty or whitespace-only.');
+        }
+
+        // Append the validated ID last so it wins when Session normalizes aliases.
+        unset($options['cardId']);
+        $options['cardId'] = $cardId;
+
+        return $this->session->signRequest('POST', '/v5/card/limit/get', $options);
+    }
+
+    /**
+     * Query card list
+     *
+     * POST /v5/card/list
+     *
+     * @param array $options
+     * @return array Bybit V5 ApiResponse envelope (retCode / retMsg / result / retExtInfo / time).
+     * @see https://bybit-exchange.github.io/docs/v5/bybit-card/card-list
+     */
+    public function listCard(array $options = []): array
+    {
+        return $this->session->signRequest('POST', '/v5/card/list', $options);
+    }
 }
